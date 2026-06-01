@@ -1,0 +1,23 @@
+[
+  {
+    "policy": "random",
+    "episodes": 100,
+    "success_rate": 0.0,
+    "mean_steps": 40.0,
+    "mean_reward": -6.636
+  },
+  {
+    "policy": "greedy_to_goal",
+    "episodes": 100,
+    "success_rate": 0.0,
+    "mean_steps": 40.0,
+    "mean_reward": -9.7
+  },
+  {
+    "policy": "world_model_mpc",
+    "episodes": 100,
+    "success_rate": 1.0,
+    "mean_steps": 12.0,
+    "mean_reward": 11.1
+  }
+]

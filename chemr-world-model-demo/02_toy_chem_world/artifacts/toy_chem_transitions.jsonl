@@ -1,0 +1,91 @@
+{"state": "advanced_core", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core", "action": "disconnect_core_suzuki", "next_state": "aryl_ring + linker_fragment", "reward": -0.2, "done": false}
+{"state": "advanced_core", "action": "disconnect_core_wrong", "next_state": "dead_protected_core", "reward": -0.2, "done": false}
+{"state": "advanced_core", "action": "disconnect_tail_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core + tail_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core + tail_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core + tail_fragment", "action": "disconnect_core_suzuki", "next_state": "aryl_ring + linker_fragment + tail_fragment", "reward": -0.2, "done": false}
+{"state": "advanced_core + tail_fragment", "action": "disconnect_core_wrong", "next_state": "dead_protected_core + tail_fragment", "reward": -0.2, "done": false}
+{"state": "advanced_core + tail_fragment", "action": "disconnect_tail_amide", "next_state": "advanced_core", "reward": -0.2, "done": false}
+{"state": "advanced_core + tail_fragment", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "advanced_core + tail_fragment", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring", "action": "disconnect_tail_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring", "action": "disconnect_ring_coupling", "next_state": "SOLVED", "reward": 10.0, "done": true}
+{"state": "aryl_ring", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment", "action": "disconnect_tail_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment", "action": "disconnect_ring_coupling", "next_state": "linker_fragment", "reward": -0.2, "done": false}
+{"state": "aryl_ring + linker_fragment", "action": "disconnect_linker_substitution", "next_state": "aryl_ring", "reward": -0.2, "done": false}
+{"state": "aryl_ring + linker_fragment + tail_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment + tail_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment + tail_fragment", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment + tail_fragment", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + linker_fragment + tail_fragment", "action": "disconnect_tail_amide", "next_state": "aryl_ring + linker_fragment", "reward": -0.2, "done": false}
+{"state": "aryl_ring + linker_fragment + tail_fragment", "action": "disconnect_ring_coupling", "next_state": "linker_fragment + tail_fragment", "reward": -0.2, "done": false}
+{"state": "aryl_ring + linker_fragment + tail_fragment", "action": "disconnect_linker_substitution", "next_state": "aryl_ring + tail_fragment", "reward": -0.2, "done": false}
+{"state": "aryl_ring + tail_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + tail_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + tail_fragment", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + tail_fragment", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "aryl_ring + tail_fragment", "action": "disconnect_tail_amide", "next_state": "aryl_ring", "reward": -0.2, "done": false}
+{"state": "aryl_ring + tail_fragment", "action": "disconnect_ring_coupling", "next_state": "tail_fragment", "reward": -0.2, "done": false}
+{"state": "aryl_ring + tail_fragment", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core", "action": "disconnect_tail_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core + tail_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core + tail_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core + tail_fragment", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core + tail_fragment", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core + tail_fragment", "action": "disconnect_tail_amide", "next_state": "dead_protected_core", "reward": -0.2, "done": false}
+{"state": "dead_protected_core + tail_fragment", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_protected_core + tail_fragment", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_unstable", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_unstable", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_unstable", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_unstable", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_unstable", "action": "disconnect_tail_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_unstable", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "dead_unstable", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment", "action": "disconnect_tail_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment", "action": "disconnect_linker_substitution", "next_state": "SOLVED", "reward": 10.0, "done": true}
+{"state": "linker_fragment + tail_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment + tail_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment + tail_fragment", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment + tail_fragment", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment + tail_fragment", "action": "disconnect_tail_amide", "next_state": "linker_fragment", "reward": -0.2, "done": false}
+{"state": "linker_fragment + tail_fragment", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "linker_fragment + tail_fragment", "action": "disconnect_linker_substitution", "next_state": "tail_fragment", "reward": -0.2, "done": false}
+{"state": "tail_fragment", "action": "disconnect_target_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "tail_fragment", "action": "disconnect_target_unstable", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "tail_fragment", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "tail_fragment", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "tail_fragment", "action": "disconnect_tail_amide", "next_state": "SOLVED", "reward": 10.0, "done": true}
+{"state": "tail_fragment", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "tail_fragment", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "target_drug", "action": "disconnect_target_amide", "next_state": "advanced_core + tail_fragment", "reward": -0.2, "done": false}
+{"state": "target_drug", "action": "disconnect_target_unstable", "next_state": "dead_unstable", "reward": -0.2, "done": false}
+{"state": "target_drug", "action": "disconnect_core_suzuki", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "target_drug", "action": "disconnect_core_wrong", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "target_drug", "action": "disconnect_tail_amide", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "target_drug", "action": "disconnect_ring_coupling", "next_state": "FAIL", "reward": -5.0, "done": true}
+{"state": "target_drug", "action": "disconnect_linker_substitution", "next_state": "FAIL", "reward": -5.0, "done": true}

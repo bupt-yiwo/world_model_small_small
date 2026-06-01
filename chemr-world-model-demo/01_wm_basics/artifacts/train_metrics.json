@@ -1,0 +1,7 @@
+{
+  "examples": 366,
+  "next_state_accuracy": 1.0,
+  "reward_mae": 9.2262816906441e-05,
+  "done_accuracy": 1.0,
+  "device": "cpu"
+}

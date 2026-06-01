@@ -1,0 +1,7 @@
+{
+  "examples": 91,
+  "next_state_accuracy": 1.0,
+  "reward_mae": 0.029402872547507286,
+  "done_accuracy": 1.0,
+  "device": "cuda"
+}

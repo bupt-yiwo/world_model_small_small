@@ -1,0 +1,13 @@
+00 0,2|key=0|door=0 --RIGHT-->
+01 1,2|key=0|door=0 --UP-->
+02 1,1|key=0|door=0 --UP-->
+03 1,0|key=0|door=0 --PICKUP-->
+04 1,0|key=1|door=0 --RIGHT-->
+05 2,0|key=1|door=0 --DOWN-->
+06 2,1|key=1|door=0 --DOWN-->
+07 2,2|key=1|door=0 --OPEN-->
+08 2,2|key=1|door=1 --RIGHT-->
+09 3,2|key=1|door=1 --RIGHT-->
+10 4,2|key=1|door=1 --RIGHT-->
+11 5,2|key=1|door=1 --RIGHT-->
+12 6,2|key=1|door=1
